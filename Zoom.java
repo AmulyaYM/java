@@ -1,44 +1,28 @@
-class Zoom {
-		static String userName = "Amulya";
-		static String email = "amulya@gmail.com";
-		static String password = "Amulya@123";
-		static String confirmPassword = "Amulya@123";
-		static long mobileNo = 9353517203L;
-		static String accountType = "Basic";
-		static String preferredLanguage = "English";
-		static String meetingPurpose = "Online Classes";
-		static long meetingId = 5443324L;
-    public static void main(String zoo[]) {
-        System.out.println("The user name is " + userName);
-        System.out.println("The email is " + email);
-        System.out.println("The password is " + password);
-        System.out.println("The confirmed password is " + confirmPassword);
-        System.out.println("The mobile number is " + mobileNo);
-        System.out.println("The account type is " + accountType);
-        System.out.println("The preferred language is " + preferredLanguage);
-        System.out.println("The meeting purpose is " + meetingPurpose);
-        System.out.println("The meeting id is " + meetingId);
+method syntax  access specifier(public static) returntype(void) methodname(parameter)
 
-        System.out.println("==================================================");
-        System.out.println("The updated data is");
+3 types of return type : void  , primitive , object reference type
+access specifier(public static) returntype(void) methodname(parameter) this is called method header
+methodname(parameter)- method signature
 
-        userName = "Ammu";
-        email = "ammu@gmail.com";
-        password = "Ammu@123";
-        confirmPassword = "Ammu@123";
-        mobileNo = 9876543210L;
-        accountType = "Pro";
-        preferredLanguage = "Kannada";
-        meetingPurpose = "Project Discussion";
-        meetingId = 9876543L;
-        System.out.println("The user name is " + userName);
-        System.out.println("The email is " + email);
-        System.out.println("The password is " + password);
-        System.out.println("The confirmed password is " + confirmPassword);
-        System.out.println("The mobile number is " + mobileNo);
-        System.out.println("The account type is " + accountType);
-        System.out.println("The preferred language is " + preferredLanguage);
-        System.out.println("The meeting purpose is " + meetingPurpose);
-        System.out.println("The meeting id is " + meetingId);
-    }
-}
+access specifier(public static) returntype(void) methodname(parameter){} -- method body 
+method body will include statements to perform some operations 
+method - functionality ,purpose 
+
+two types of methods -- static ,  non static
+METHOD -- group of ststements which is used to perform operations on references 
+
+returntype---- object ref type (class type,interface type, enum, string)
+             primitive(int byte,short long char ,boolean,float)
+              void 
+method overloading -- when a class have one method using it more times with some additional or different parameter
+Method Overloading in Java is a feature that allows a class to have multiple methods with the same name but different parameter lists. This is an example of compile-time polymorphism (static polymorphism).
+
+Rules for Method Overloading
+
+Methods must differ in at least one of the following:
+
+Number of parameters
+Type of parameters
+Order of parameter types
+
+Changing only the return type does not overload a method.
