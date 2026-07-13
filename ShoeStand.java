@@ -1,0 +1,58 @@
+class ShoeStand{
+		static String material;
+		static String color;
+		static int noOfCompartments;
+		static int productLength;
+		static int netQuantity;
+		static String type;
+		static int productHeight;
+		static int productBreadth;
+		static double weight;
+		static String productUnit;
+		static String size;
+		static String weightUnit;
+		static String brand;
+		static String foldable;
+		static String maximumLoadCapacity;
+		static String warranty;
+		static String installationGuide;
+		static String countryOfOrigin;
+    public static void main(String shoe[]){
+        material = "Plastic";
+        color = "White";
+        noOfCompartments = 6;
+        productLength = 10;
+        netQuantity = 1;
+        type = "Collapsible Shoe Stand";
+        productHeight = 10;
+        productBreadth = 10;
+        weight = 0.2;
+        productUnit = "cm";
+        size = "6 Shelves";
+        weightUnit = "g";
+        brand = "STELITE";
+        foldable = "Yes";
+        maximumLoadCapacity = "100kg";
+        warranty = "Not Applicable";
+        installationGuide = "No";
+        countryOfOrigin = "India";
+        System.out.println("Material is " + material);
+        System.out.println("Color is " + color);
+        System.out.println("Number of Compartments is " + noOfCompartments);
+        System.out.println("Product Length is " + productLength);
+        System.out.println("Net Quantity is " + netQuantity);
+        System.out.println("Type is " + type);
+        System.out.println("Product Height is " + productHeight);
+        System.out.println("Product Breadth is " + productBreadth);
+        System.out.println("Weight is " + weight);
+        System.out.println("Product Unit is " + productUnit);
+        System.out.println("Size is " + size);
+        System.out.println("Weight Unit is " + weightUnit);
+        System.out.println("Brand is " + brand);
+        System.out.println("Foldable is " + foldable);
+        System.out.println("Maximum Load Capacity is " + maximumLoadCapacity);
+        System.out.println("Warranty is " + warranty);
+        System.out.println("Installation Guide is " + installationGuide);
+        System.out.println("Country Of Origin is " + countryOfOrigin);
+    }
+}
