@@ -1,0 +1,9 @@
+class LunchBox{
+	public static void main(String box[]){
+		System.out.println("SAFEST BENTO IN TOWN - MADE WITH BEST SS304 GRADE STAINLESS STEEL: Designed with Safety at its core - Tydbyt uses the best quality SS304 stainless steel, which is rust-resistant and corrosion-resistant. The non-reactive steel surface helps keep food pure, fresh and free from unwanted chemical interactions. The top quality steel used in Tydbyt ensures your meals remain clean, hygienic and true to taste. Further, the lids are made from high-quality BPA-free, food-grade materials compliant with FDA standards, ensuring safe food contact while providing a secure and durable seal for everyday use.");
+		System.out.println("IDEAL LUNCH BOX FOR KIDS BOYS & Girls: Specially designed as a lunch box for kids boys & girls, this durable stainless steel tiffin box for school is perfect for everyday school meals. Compact, sturdy, and easy to carry in school bags.");
+		System.out.println("3 COMPARTMENT STEEL TIFFIN BOX: This steel tiffin box 3 compartment design includes 3 separate stainless steel containers with BPA-free silicone lids. Keeps chapati, rice, sabzi, fruits, and snacks neatly separated — making it a practical school lunch box for kids boys.");
+		System.out.println("SPILL-RESISTANT & SECURE CLOSURE: Built with secure silicone-sealed lids, this steel lunch box for kids boys is spill-resistant and suitable for semi-solid foods. (Not recommended for watery liquids.) Safe for school bags and office carry.");
+		System.out.println(" FOR SCHOOL Kids & OFFICE MEN: Not just for kids — it also works as a compact steel tiffin box for office men and a smart lunch box for office men who prefer carrying home-cooked meals.");		
+	}
+}
