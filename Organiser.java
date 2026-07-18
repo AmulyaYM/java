@@ -1,9 +1,0 @@
-class Organiser{	
-	 public static void main(String cloths[]){	
-		System.out.println("𝗛𝗶𝗴𝗵-𝗤𝘂𝗮𝗹𝗶𝘁𝘆 𝗠𝗮𝘁𝗲𝗿𝗶𝗮𝗹 𝗳𝗼𝗿 𝗗𝘂𝗿𝗮𝗯𝗶𝗹𝗶𝘁𝘆:This wardrobe organizer for storage is crafted from premium, odorless woven fabric and reinforced with sturdy cardboard, ensuring lasting durability for all your clothing and accessories. It’s ideal as an almirah organizer or undergarments organizer to keep everything in place without sagging or losing shape.");
-		System.out.println("𝐃𝐞𝐜𝐥𝐮𝐭𝐭𝐞𝐫 𝐚𝐧𝐝 𝐎𝐫𝐠𝐚𝐧𝐢𝐳𝐞 𝐰𝐢𝐭𝐡 𝐨𝐮𝐫 𝐖𝐚𝐫𝐝𝐫𝐨𝐛𝐞 𝐎𝐫𝐠𝐚𝐧𝐢𝐳𝐞𝐫: Say goodbye to cluttered spaces with our versatile wardrobe organiser. This organizers storage box for clothes keeps your cupboard and drawers tidy, making it easy to find all your essentials.");
-		System.out.println("𝐕𝐞𝐫𝐬𝐚𝐭𝐢𝐥𝐞 𝐒𝐭𝐨𝐫𝐚𝐠𝐞 𝐁𝐨𝐱 𝐟𝐨𝐫 𝐂𝐥𝐨𝐭𝐡𝐞𝐬: Perfect as an organizer for wardrobe spaces, this set includes 4 pieces of storage boxes, each featuring 1 slots for efficient organization. Ideal for holding T-shirts, jeans, sweaters ,sweatshirts, pants, shirts, clothes, and other essentials, each box measures L47 x W28 x H18 cm, making it a practical addition to any cupboard organizer or cloth storage box for wardrobe.");
-		System.out.println("𝐄𝐟𝐟𝐢𝐜𝐢𝐞𝐧𝐭 𝐚𝐧𝐝 𝐀𝐜𝐜𝐞𝐬𝐬𝐢𝐛𝐥𝐞 𝐒𝐭𝐨𝐫𝐚𝐠𝐞 𝐒𝐨𝐥𝐮𝐭𝐢𝐨𝐧: This wardrobe organizer folds flat when not in use, saving space in any cloth organizer or storage box for wardrobe setup. Perfect for maximizing drawer or cupboard organizer space.");
-		System.out.println("Colla𝐩𝐬𝐢𝐛𝐥𝐞 𝐚𝐧𝐝 𝐒𝐩𝐚𝐜𝐞-𝐒𝐚𝐯𝐢𝐧𝐠 𝐃𝐞𝐬𝐢𝐠𝐧:Our clothes organizer for wardrobe provides quick access to neatly sorted items, transforming any cloth storage box for wardrobe into an easy-to-navigate system for a clutter-free space.");
-	 }
-}
