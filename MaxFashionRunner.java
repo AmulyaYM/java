@@ -1,9 +1,6 @@
 class MaxFashionRunner{
  public static void main(String[] account){
-	 String firstName = "Amulya";
-	 String lastName =  "bedag";
-	
-	boolean accountIsCreated = MaxFashion.createMaxAccount(firstName,lastName,null,8947561234l,"amulya@gmail.com","amulya");
+	boolean accountIsCreated = MaxFashion.createMaxAccount("Amulya","Bedag",null,8947561234l,"amulya@gmail.com","amulya");
 	System.out.println("the user account is created"+ accountIsCreated);
 	
 	if (accountIsCreated == true)

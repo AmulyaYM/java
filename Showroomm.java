@@ -13,16 +13,75 @@ class Showroom {
 
         boolean isStarted = false;
 
-        showroomName = sName;
-        location = place;
-        managerName = manager;
-        customerName = cName;
-        customerAge = age;
-        vehicleModel = model;
-        contactNumber = contact;
-        vehicleNumber = vehicleNo;
+        boolean isShowroomNameValid = false;
+        boolean isLocationValid = false;
+        boolean isManagerNameValid = false;
+        boolean isCustomerNameValid = false;
+        boolean isCustomerAgeValid = false;
+        boolean isVehicleModelValid = false;
+        boolean isContactNumberValid = false;
+        boolean isVehicleNumberValid = false;
 
-        isStarted = true;
+        if (sName != null) {
+            showroomName = sName;
+            isShowroomNameValid = true;
+        } else
+            System.out.println("Invalid Showroom Name");
+
+        if (place != null) {
+            location = place;
+            isLocationValid = true;
+        } else
+            System.out.println("Invalid Location");
+
+        if (manager != null) {
+            managerName = manager;
+            isManagerNameValid = true;
+        } else
+            System.out.println("Invalid Manager Name");
+
+        if (cName != null) {
+            customerName = cName;
+            isCustomerNameValid = true;
+        } else
+            System.out.println("Invalid Customer Name");
+
+        if (age > 0) {
+            customerAge = age;
+            isCustomerAgeValid = true;
+        } else
+            System.out.println("Invalid Customer Age");
+
+        if (model != null) {
+            vehicleModel = model;
+            isVehicleModelValid = true;
+        } else
+            System.out.println("Invalid Vehicle Model");
+
+        if (contact != 0L) {
+            contactNumber = contact;
+            isContactNumberValid = true;
+        } else
+            System.out.println("Invalid Contact Number");
+
+        if (vehicleNo != null) {
+            vehicleNumber = vehicleNo;
+            isVehicleNumberValid = true;
+        } else
+            System.out.println("Invalid Vehicle Number");
+
+        if (isShowroomNameValid == true &&
+            isLocationValid == true &&
+            isManagerNameValid == true &&
+            isCustomerNameValid == true &&
+            isCustomerAgeValid == true &&
+            isVehicleModelValid == true &&
+            isContactNumberValid == true &&
+            isVehicleNumberValid == true) {
+
+            isStarted = true;
+        }
+
         return isStarted;
     }
 

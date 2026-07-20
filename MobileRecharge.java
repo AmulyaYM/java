@@ -9,20 +9,79 @@ class MobileRecharge {
     static long mobileNumber;
     static String transactionId;
 
-    public static boolean startMobileRecharge(String provider, String place,String retailer, String cName, int age, String plan,long mobileNo, String txnId) {
+    public static boolean startMobileRecharge(String provider, String place, String retailer, String cName, int age, String plan,long mobileNo, String txnId) {
 
         boolean isStarted = false;
 
-        serviceProvider = provider;
-        location = place;
-        retailerName = retailer;
-        customerName = cName;
-        customerAge = age;
-        rechargePlan = plan;
-        mobileNumber = mobileNo;
-        transactionId = txnId;
+        boolean isServiceProviderValid = false;
+        boolean isLocationValid = false;
+        boolean isRetailerNameValid = false;
+        boolean isCustomerNameValid = false;
+        boolean isCustomerAgeValid = false;
+        boolean isRechargePlanValid = false;
+        boolean isMobileNumberValid = false;
+        boolean isTransactionIdValid = false;
 
-        isStarted = true;
+        if (provider != null) {
+            serviceProvider = provider;
+            isServiceProviderValid = true;
+        } else
+            System.out.println("Invalid Service Provider");
+
+        if (place != null) {
+            location = place;
+            isLocationValid = true;
+        } else
+            System.out.println("Invalid Location");
+
+        if (retailer != null) {
+            retailerName = retailer;
+            isRetailerNameValid = true;
+        } else
+            System.out.println("Invalid Retailer Name");
+
+        if (cName != null) {
+            customerName = cName;
+            isCustomerNameValid = true;
+        } else
+            System.out.println("Invalid Customer Name");
+
+        if (age > 0) {
+            customerAge = age;
+            isCustomerAgeValid = true;
+        } else
+            System.out.println("Invalid Customer Age");
+
+        if (plan != null) {
+            rechargePlan = plan;
+            isRechargePlanValid = true;
+        } else
+            System.out.println("Invalid Recharge Plan");
+
+        if (mobileNo != 0L) {
+            mobileNumber = mobileNo;
+            isMobileNumberValid = true;
+        } else
+            System.out.println("Invalid Mobile Number");
+
+        if (txnId != null) {
+            transactionId = txnId;
+            isTransactionIdValid = true;
+        } else
+            System.out.println("Invalid Transaction ID");
+
+        if (isServiceProviderValid == true &&
+            isLocationValid == true &&
+            isRetailerNameValid == true &&
+            isCustomerNameValid == true &&
+            isCustomerAgeValid == true &&
+            isRechargePlanValid == true &&
+            isMobileNumberValid == true &&
+            isTransactionIdValid == true) {
+
+            isStarted = true;
+        }
+
         return isStarted;
     }
 

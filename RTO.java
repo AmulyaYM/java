@@ -9,20 +9,79 @@ class RTO {
     static long contactNumber;
     static String vehicleNumber;
 
-    public static boolean startRTO(String oName, String place, String officer,String aName, int age, String vehicle ,long contact, String vehicleNo) {
+    public static boolean startRTO(String oName, String place, String officer,String aName, int age, String vehicle,long contact, String vehicleNo) {
 
         boolean isStarted = false;
 
-        officeName = oName;
-        location = place;
-        officerName = officer;
-        applicantName = aName;
-        applicantAge = age;
-        vehicleType = vehicle;
-        contactNumber = contact;
-        vehicleNumber = vehicleNo;
+        boolean isOfficeNameValid = false;
+        boolean isLocationValid = false;
+        boolean isOfficerNameValid = false;
+        boolean isApplicantNameValid = false;
+        boolean isApplicantAgeValid = false;
+        boolean isVehicleTypeValid = false;
+        boolean isContactNumberValid = false;
+        boolean isVehicleNumberValid = false;
 
-        isStarted = true;
+        if (oName != null) {
+            officeName = oName;
+            isOfficeNameValid = true;
+        } else
+            System.out.println("Invalid Office Name");
+
+        if (place != null) {
+            location = place;
+            isLocationValid = true;
+        } else
+            System.out.println("Invalid Location");
+
+        if (officer != null) {
+            officerName = officer;
+            isOfficerNameValid = true;
+        } else
+            System.out.println("Invalid Officer Name");
+
+        if (aName != null) {
+            applicantName = aName;
+            isApplicantNameValid = true;
+        } else
+            System.out.println("Invalid Applicant Name");
+
+        if (age > 0) {
+            applicantAge = age;
+            isApplicantAgeValid = true;
+        } else
+            System.out.println("Invalid Applicant Age");
+
+        if (vehicle != null) {
+            vehicleType = vehicle;
+            isVehicleTypeValid = true;
+        } else
+            System.out.println("Invalid Vehicle Type");
+
+        if (contact != 0L) {
+            contactNumber = contact;
+            isContactNumberValid = true;
+        } else
+            System.out.println("Invalid Contact Number");
+
+        if (vehicleNo != null) {
+            vehicleNumber = vehicleNo;
+            isVehicleNumberValid = true;
+        } else
+            System.out.println("Invalid Vehicle Number");
+
+        if (isOfficeNameValid == true &&
+            isLocationValid == true &&
+            isOfficerNameValid == true &&
+            isApplicantNameValid == true &&
+            isApplicantAgeValid == true &&
+            isVehicleTypeValid == true &&
+            isContactNumberValid == true &&
+            isVehicleNumberValid == true) {
+
+            isStarted = true;
+        }
+
         return isStarted;
     }
 

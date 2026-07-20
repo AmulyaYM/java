@@ -9,20 +9,79 @@ class Temple {
     static long contactNumber;
     static String receiptNumber;
 
-    public static boolean startTemple(String tName, String place, String priest,String dName, int age, String pooja ,long contact, String receiptNo) {
+    public static boolean startTemple(String tName, String place, String priest, String dName, int age, String pooja, long contact, String receiptNo) {
 
         boolean isStarted = false;
 
-        templeName = tName;
-        location = place;
-        priestName = priest;
-        devoteeName = dName;
-        devoteeAge = age;
-        poojaType = pooja;
-        contactNumber = contact;
-        receiptNumber = receiptNo;
+        boolean isTempleNameValid = false;
+        boolean isLocationValid = false;
+        boolean isPriestNameValid = false;
+        boolean isDevoteeNameValid = false;
+        boolean isDevoteeAgeValid = false;
+        boolean isPoojaTypeValid = false;
+        boolean isContactNumberValid = false;
+        boolean isReceiptNumberValid = false;
 
-        isStarted = true;
+        if (tName != null) {
+            templeName = tName;
+            isTempleNameValid = true;
+        } else
+            System.out.println("Invalid Temple Name");
+
+        if (place != null) {
+            location = place;
+            isLocationValid = true;
+        } else
+            System.out.println("Invalid Location");
+
+        if (priest != null) {
+            priestName = priest;
+            isPriestNameValid = true;
+        } else
+            System.out.println("Invalid Priest Name");
+
+        if (dName != null) {
+            devoteeName = dName;
+            isDevoteeNameValid = true;
+        } else
+            System.out.println("Invalid Devotee Name");
+
+        if (age > 0) {
+            devoteeAge = age;
+            isDevoteeAgeValid = true;
+        } else
+            System.out.println("Invalid Devotee Age");
+
+        if (pooja != null) {
+            poojaType = pooja;
+            isPoojaTypeValid = true;
+        } else
+            System.out.println("Invalid Pooja Type");
+
+        if (contact != 0L) {
+            contactNumber = contact;
+            isContactNumberValid = true;
+        } else
+            System.out.println("Invalid Contact Number");
+
+        if (receiptNo != null) {
+            receiptNumber = receiptNo;
+            isReceiptNumberValid = true;
+        } else
+            System.out.println("Invalid Receipt Number");
+
+        if (isTempleNameValid == true &&
+            isLocationValid == true &&
+            isPriestNameValid == true &&
+            isDevoteeNameValid == true &&
+            isDevoteeAgeValid == true &&
+            isPoojaTypeValid == true &&
+            isContactNumberValid == true &&
+            isReceiptNumberValid == true) {
+
+            isStarted = true;
+        }
+
         return isStarted;
     }
 

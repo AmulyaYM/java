@@ -9,20 +9,79 @@ class RailwayStation {
     static long contactNumber;
     static String trainNumber;
 
-    public static boolean startRailwayStation(String sName, String place, String master,String pName, int age, String train,long contact, String trainNo) {
+    public static boolean startRailwayStation(String sName, String place, String master, String pName, int age, String train, long contact, String trainNo) {
 
         boolean isStarted = false;
 
-        stationName = sName;
-        location = place;
-        stationMaster = master;
-        passengerName = pName;
-        passengerAge = age;
-        trainName = train;
-        contactNumber = contact;
-        trainNumber = trainNo;
+        boolean isStationNameValid = false;
+        boolean isLocationValid = false;
+        boolean isStationMasterValid = false;
+        boolean isPassengerNameValid = false;
+        boolean isPassengerAgeValid = false;
+        boolean isTrainNameValid = false;
+        boolean isContactNumberValid = false;
+        boolean isTrainNumberValid = false;
 
-        isStarted = true;
+        if (sName != null) {
+            stationName = sName;
+            isStationNameValid = true;
+        } else
+            System.out.println("Invalid Station Name");
+
+        if (place != null) {
+            location = place;
+            isLocationValid = true;
+        } else
+            System.out.println("Invalid Location");
+
+        if (master != null) {
+            stationMaster = master;
+            isStationMasterValid = true;
+        } else
+            System.out.println("Invalid Station Master");
+
+        if (pName != null) {
+            passengerName = pName;
+            isPassengerNameValid = true;
+        } else
+            System.out.println("Invalid Passenger Name");
+
+        if (age > 0) {
+            passengerAge = age;
+            isPassengerAgeValid = true;
+        } else
+            System.out.println("Invalid Passenger Age");
+
+        if (train != null) {
+            trainName = train;
+            isTrainNameValid = true;
+        } else
+            System.out.println("Invalid Train Name");
+
+        if (contact != 0L) {
+            contactNumber = contact;
+            isContactNumberValid = true;
+        } else
+            System.out.println("Invalid Contact Number");
+
+        if (trainNo != null) {
+            trainNumber = trainNo;
+            isTrainNumberValid = true;
+        } else
+            System.out.println("Invalid Train Number");
+
+        if (isStationNameValid == true &&
+            isLocationValid == true &&
+            isStationMasterValid == true &&
+            isPassengerNameValid == true &&
+            isPassengerAgeValid == true &&
+            isTrainNameValid == true &&
+            isContactNumberValid == true &&
+            isTrainNumberValid == true) {
+
+            isStarted = true;
+        }
+
         return isStarted;
     }
 

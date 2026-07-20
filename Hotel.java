@@ -9,20 +9,79 @@ class Hotel {
     static int roomNumber;
     static String roomType;
 
-    public static boolean startHotel(String hName, String place, String mName,String cName, int age, String type, long contact, int room) {
+    public static boolean startHotel(String hName, String place, String mName,String cName, int age, String type,long contact, int room) {
 
         boolean isStarted = false;
 
-        hotelName = hName;
-        location = place;
-        managerName = mName;
-        customerName = cName;
-        customerAge = age;
-        roomType = type;
-        contactNumber = contact;
-        roomNumber = room;
+        boolean isHotelNameValid = false;
+        boolean isLocationValid = false;
+        boolean isManagerNameValid = false;
+        boolean isCustomerNameValid = false;
+        boolean isCustomerAgeValid = false;
+        boolean isRoomTypeValid = false;
+        boolean isContactNumberValid = false;
+        boolean isRoomNumberValid = false;
 
-        isStarted = true;
+        if (hName != null) {
+            hotelName = hName;
+            isHotelNameValid = true;
+        } else
+            System.out.println("Invalid Hotel Name");
+
+        if (place != null) {
+            location = place;
+            isLocationValid = true;
+        } else
+            System.out.println("Invalid Location");
+
+        if (mName != null) {
+            managerName = mName;
+            isManagerNameValid = true;
+        } else
+            System.out.println("Invalid Manager Name");
+
+        if (cName != null) {
+            customerName = cName;
+            isCustomerNameValid = true;
+        } else
+            System.out.println("Invalid Customer Name");
+
+        if (age > 0) {
+            customerAge = age;
+            isCustomerAgeValid = true;
+        } else
+            System.out.println("Invalid Customer Age");
+
+        if (type != null) {
+            roomType = type;
+            isRoomTypeValid = true;
+        } else
+            System.out.println("Invalid Room Type");
+
+        if (contact != 0L) {
+            contactNumber = contact;
+            isContactNumberValid = true;
+        } else
+            System.out.println("Invalid Contact Number");
+
+        if (room > 0) {
+            roomNumber = room;
+            isRoomNumberValid = true;
+        } else
+            System.out.println("Invalid Room Number");
+
+        if (isHotelNameValid == true &&
+            isLocationValid == true &&
+            isManagerNameValid == true &&
+            isCustomerNameValid == true &&
+            isCustomerAgeValid == true &&
+            isRoomTypeValid == true &&
+            isContactNumberValid == true &&
+            isRoomNumberValid == true) {
+
+            isStarted = true;
+        }
+
         return isStarted;
     }
 

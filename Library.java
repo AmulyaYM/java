@@ -9,20 +9,79 @@ class Library {
     static long contactNumber;
     static int libraryCardNumber;
 
-    public static boolean startLibrary(String lName, String place, String librarian, String sName, int age, String book,long contact, int cardNo) {
+    public static boolean startLibrary(String lName, String place, String librarian,String sName, int age, String book,long contact, int cardNo) {
 
         boolean isStarted = false;
 
-        libraryName = lName;
-        location = place;
-        librarianName = librarian;
-        studentName = sName;
-        studentAge = age;
-        bookName = book;
-        contactNumber = contact;
-        libraryCardNumber = cardNo;
+        boolean isLibraryNameValid = false;
+        boolean isLocationValid = false;
+        boolean isLibrarianNameValid = false;
+        boolean isStudentNameValid = false;
+        boolean isStudentAgeValid = false;
+        boolean isBookNameValid = false;
+        boolean isContactNumberValid = false;
+        boolean isLibraryCardNumberValid = false;
 
-        isStarted = true;
+        if (lName != null) {
+            libraryName = lName;
+            isLibraryNameValid = true;
+        } else
+            System.out.println("Invalid Library Name");
+
+        if (place != null) {
+            location = place;
+            isLocationValid = true;
+        } else
+            System.out.println("Invalid Location");
+
+        if (librarian != null) {
+            librarianName = librarian;
+            isLibrarianNameValid = true;
+        } else
+            System.out.println("Invalid Librarian Name");
+
+        if (sName != null) {
+            studentName = sName;
+            isStudentNameValid = true;
+        } else
+            System.out.println("Invalid Student Name");
+
+        if (age > 0) {
+            studentAge = age;
+            isStudentAgeValid = true;
+        } else
+            System.out.println("Invalid Student Age");
+
+        if (book != null) {
+            bookName = book;
+            isBookNameValid = true;
+        } else
+            System.out.println("Invalid Book Name");
+
+        if (contact != 0L) {
+            contactNumber = contact;
+            isContactNumberValid = true;
+        } else
+            System.out.println("Invalid Contact Number");
+
+        if (cardNo > 0) {
+            libraryCardNumber = cardNo;
+            isLibraryCardNumberValid = true;
+        } else
+            System.out.println("Invalid Library Card Number");
+
+        if (isLibraryNameValid == true &&
+            isLocationValid == true &&
+            isLibrarianNameValid == true &&
+            isStudentNameValid == true &&
+            isStudentAgeValid == true &&
+            isBookNameValid == true &&
+            isContactNumberValid == true &&
+            isLibraryCardNumberValid == true) {
+
+            isStarted = true;
+        }
+
         return isStarted;
     }
 
